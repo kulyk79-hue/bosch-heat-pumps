@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Теплові насоси Bosch - Технічний портал для монтажників | Mega-Ton</title>
+    <meta name="description" content="Повний каталог теплових насосів Bosch: характеристики, схеми підключення, інструкції з монтажу. Офіційний портал для професійних інсталяторів.">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+```
+    :root {
+        --bosch-red: #EA0016;
+        --red-dark: #C00012;
+        --red-light: #FF1A2F;
+        --bg-white: #FFFFFF;
+        --bg-light: #F8F9FA;
+        --text-dark: #2C3E50;
+        --text-gray: #6C757D;
+        --border-gray: #DEE2E6;
+        --green-accent: #28A745;
+        --blue-accent: #007BFF;
+    }
+
+    body {
+        font-family: 'Open Sans', sans-serif;
+        background: var(--bg-light);
+        color: var(--text-dark);
+        line-height: 1.6;
+    }
+
+    /* Header */
+    .top-bar {
+        background: var(--bosch-red);
+        color: white;
+        padding: 0.5rem 0;
+        font-size: 0.9rem;
+    }
+
+    .top-bar-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .top-bar-links a {
+        color: white;
+        text-decoration: none;
+        margin-left: 1.5rem;
+        transition: opacity 0.3s;
+    }
+
+    .top-bar-links a:hover {
+        opacity: 0.8;
+    }
+
+    header {
+        background: white;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .header-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .logo-img {
+        width: 150px;
+        height: auto;
+    }
+
+    .logo-text {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--bosch-red);
+    }
+
+    .logo-subtitle {
+        font-size: 0.85rem;
+        color: var(--text-gray);
+    }
+
+    nav {
+        display: flex;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    nav a {
+        color: var(--text-dark);
+        text-decoration: none;
+        font-weight: 500;
+        padding: 0.5rem 0;
+        border-bottom: 2px solid transparent;
+        transition: all 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+        color: var(--bosch-red);
+        border-bottom-color: var(--bosch-red);
+    }
+
+    /* Breadcrumbs */
+    .breadcrumbs {
+        max-width: 1200px;
+        margin: 1rem auto;
+        padding: 0 2rem;
+        font-size: 0.9rem;
+        color: var(--text-gray);
+    }
+
+    .breadcrumbs a {
+        color: var(--text-gray);
+        text-decoration: none;
+    }
+
+    .breadcrumbs a:hover {
+        color: var(--bosch-red);
+    }
+
+    /* Container */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+        background: white;
+        box-shadow: 0 0 20px rgba(0,0,0,0.05);
+    }
+
+    /* Hero Banner */
+    .hero-banner {
+        background: linear-gradient(135deg, var(--bosch-red) 0%, var(--red-dark) 100%);
+        color: white;
+        padding: 3rem 2rem;
+        border-radius: 8px;
+        margin-bottom: 3rem;
+        text-align: center;
+    }
+
+    .hero-banner h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+
+    .hero-banner p {
+        font-size: 1.1rem;
+        opacity: 0.95;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+
+    /* Page Title */
+    .page-title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+        padding-bottom: 1rem;
+        border-bottom: 3px solid var(--bosch-red);
+    }
+
+    .page-subtitle {
+        color: var(--text-gray);
+        margin-bottom: 2rem;
+    }
+
+    /* Sidebar Layout */
+    .content-wrapper {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .sidebar {
+        background: var(--bg-light);
+        padding: 1.5rem;
+        border-radius: 8px;
+        height: fit-content;
+        position: sticky;
+        top: 100px;
+    }
+
+    .sidebar h3 {
+        font-size: 1.1rem;
+        color: var(--text-dark);
+        margin-bottom: 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid var(--bosch-red);
+    }
+
+    .sidebar-menu {
+        list-style: none;
+    }
+
+    .sidebar-menu li {
+        margin-bottom: 0.5rem;
+    }
+
+    .sidebar-menu a {
+        color: var(--text-gray);
+        text-decoration: none;
+        display: block;
+        padding: 0.5rem;
+        border-radius: 4px;
+        transition: all 0.3s;
+    }
+
+    .sidebar-menu a:hover,
+    .sidebar-menu a.active {
+        background: white;
+        color: var(--bosch-red);
+        padding-left: 1rem;
+    }
+
+    .main-content {
+        background: white;
+    }
+
+    /* Product Cards Grid */
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 2rem;
+        margin: 2rem 0;
+    }
+
+    .product-card {
+        background: white;
+        border: 1px solid var(--border-gray);
+        border-radius: 8px;
+        overflow: hidden;
+        transition: all 0.3s;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-card:hover {
+        box-shadow: 0 5px 20px rgba(234, 0, 22, 0.15);
+        transform: translateY(-5px);
+    }
+
+    .product-image {
+        background: var(--bg-light);
+        padding: 2rem;
+        text-align: center;
+        height: 200px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .product-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: var(--bosch-red);
+        color: white;
+        padding: 0.3rem 0.8rem;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+    }
+
+    .product-image-placeholder {
+        width: 100%;
+        height: 150px;
+        background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 3rem;
+        color: var(--bosch-red);
+    }
+
+    .product-info {
+        padding: 1.5rem;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+    }
+
+    .product-type {
+        color: var(--bosch-red);
+        font-size: 0.9rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+
+    .product-specs {
+        list-style: none;
+        margin: 1rem 0;
+        flex-grow: 1;
+    }
+
+    .product-specs li {
+        padding: 0.4rem 0;
+        border-bottom: 1px solid var(--border-gray);
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.9rem;
+    }
+
+    .spec-label {
+        color: var(--text-gray);
+    }
+
+    .spec-value {
+        font-weight: 600;
+        color: var(--text-dark);
+    }
+
+    .product-description {
+        color: var(--text-gray);
+        font-size: 0.9rem;
+        margin: 1rem 0;
+        line-height: 1.6;
+    }
+
+    .product-actions {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 1rem;
+    }
+
+    .btn {
+        flex: 1;
+        padding: 0.75rem;
+        border: none;
+        border-radius: 4px;
+        font-weight: 600;
+        cursor: pointer;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s;
+        font-size: 0.9rem;
+    }
+
+    .btn-primary {
+        background: var(--bosch-red);
+        color: white;
+    }
+
+    .btn-primary:hover {
+        background: var(--red-dark);
+    }
+
+    .btn-secondary {
+        background: white;
+        color: var(--bosch-red);
+        border: 2px solid var(--bosch-red);
+    }
+
+    .btn-secondary:hover {
+        background: var(--bosch-red);
+        color: white;
+    }
+
+    /* Info Boxes */
+    .info-box {
+        background: #E7F3FF;
+        border-left: 4px solid var(--blue-accent);
+        padding: 1.5rem;
+        margin: 2rem 0;
+        border-radius: 4px;
+    }
+
+    .info-box h4 {
+        color: var(--blue-accent);
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    .warning-box {
+        background: #FFF3CD;
+        border-left: 4px solid #FFC107;
+        padding: 1.5rem;
+        margin: 2rem 0;
+        border-radius: 4px;
+    }
+
+    .warning-box h4 {
+        color: #856404;
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    .success-box {
+        background: #D4EDDA;
+        border-left: 4px solid var(--green-accent);
+        padding: 1.5rem;
+        margin: 2rem 0;
+        border-radius: 4px;
+    }
+
+    .success-box h4 {
+        color: var(--green-accent);
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    /* Tabs */
+    .tabs {
+        display: flex;
+        gap: 0.5rem;
+        border-bottom: 2px solid var(--border-gray);
+        margin: 2rem 0 0 0;
+    }
+
+    .tab {
+        padding: 1rem 2rem;
+        background: transparent;
+        border: none;
+        color: var(--text-gray);
+        font-weight: 600;
+        cursor: pointer;
+        border-bottom: 3px solid transparent;
+        transition: all 0.3s;
+    }
+
+    .tab:hover {
+        color: var(--bosch-red);
+    }
+
+    .tab.active {
+        color: var(--bosch-red);
+        border-bottom-color: var(--bosch-red);
+    }
+
+    .tab-content {
+        display: none;
+        padding: 2rem 0;
+    }
+
+    .tab-content.active {
+        display: block;
+    }
+
+    /* Schema Cards */
+    .schema-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 2rem;
+        margin: 2rem 0;
+    }
+
+    .schema-card {
+        background: white;
+        border: 2px solid var(--border-gray);
+        border-radius: 8px;
+        padding: 2rem;
+        transition: all 0.3s;
+    }
+
+    .schema-card:hover {
+        border-color: var(--bosch-red);
+        box-shadow: 0 5px 15px rgba(234, 0, 22, 0.1);
+    }
+
+    .schema-number {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background: var(--bosch-red);
+        color: white;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 40px;
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+    }
+
+    .schema-title {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 1rem;
+    }
+
+    .schema-description {
+        color: var(--text-gray);
+        margin-bottom: 1rem;
+        line-height: 1.6;
+    }
+
+    .schema-list {
+        list-style: none;
+        margin: 1rem 0;
+    }
+
+    .schema-list li {
+        padding: 0.5rem 0 0.5rem 1.5rem;
+        position: relative;
+        color: var(--text-gray);
+    }
+
+    .schema-list li::before {
+        content: '✓';
+        position: absolute;
+        left: 0;
+        color: var(--green-accent);
+        font-weight: bold;
+    }
+
+    /* Table */
+    .specs-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 2rem 0;
+        background: white;
+    }
+
+    .specs-table thead {
+        background: var(--bg-light);
+    }
+
+    .specs-table th {
+        padding: 1rem;
+        text-align: left;
+        font-weight: 600;
+        color: var(--text-dark);
+        border-bottom: 2px solid var(--bosch-red);
+    }
+
+    .specs-table td {
+        padding: 1rem;
+        border-bottom: 1px solid var(--border-gray);
+        color: var(--text-gray);
+    }
+
+    .specs-table tbody tr:hover {
+        background: var(--bg-light);
+    }
+
+    /* Features */
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin: 2rem 0;
+    }
+
+    .feature {
+        text-align: center;
+        padding: 2rem;
+        background: var(--bg-light);
+        border-radius: 8px;
+        transition: all 0.3s;
+    }
+
+    .feature:hover {
+        background: white;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .feature-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .feature-title {
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+    }
+
+    .feature-text {
+        color: var(--text-gray);
+        font-size: 0.9rem;
+    }
+
+    /* Installation Steps */
+    .installation-steps {
+        counter-reset: step-counter;
+    }
+
+    .installation-step {
+        padding: 1.5rem;
+        margin: 1.5rem 0;
+        background: var(--bg-light);
+        border-radius: 8px;
+        border-left: 4px solid var(--bosch-red);
+        position: relative;
+        padding-left: 4rem;
+    }
+
+    .installation-step::before {
+        counter-increment: step-counter;
+        content: counter(step-counter);
+        position: absolute;
+        left: 1rem;
+        top: 1.5rem;
+        width: 35px;
+        height: 35px;
+        background: var(--bosch-red);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 1.1rem;
+    }
+
+    .step-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+    }
+
+    .step-description {
+        color: var(--text-gray);
+        line-height: 1.6;
+    }
+
+    /* Footer */
+    footer {
+        background: var(--text-dark);
+        color: white;
+        margin-top: 4rem;
+        padding: 3rem 0 1rem;
+    }
+
+    .footer-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+    }
+
+    .footer-section h4 {
+        color: white;
+        margin-bottom: 1rem;
+        font-size: 1.1rem;
+    }
+
+    .footer-section ul {
+        list-style: none;
+    }
+
+    .footer-section ul li {
+        margin-bottom: 0.5rem;
+    }
+
+    .footer-section a {
+        color: rgba(255,255,255,0.7);
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .footer-section a:hover {
+        color: var(--bosch-red);
+    }
+
+    .footer-bottom {
+        max-width: 1200px;
+        margin: 2rem auto 0;
+        padding: 2rem 2rem 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        text-align: center;
+        color: rgba(255,255,255,0.5);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .content-wrapper {
+            grid-template-columns: 1fr;
+        }
+
+        .sidebar {
+            position: static;
+        }
+
+        nav {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .products-grid,
+        .schema-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .hero-banner h1 {
+            font-size: 1.8rem;
+        }
+
+        .tabs {
+            flex-wrap: wrap;
+        }
+
+        .tab {
+            padding: 0.75rem 1rem;
+        }
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+        animation: fadeIn 0.6s ease-out;
+    }
+</style>
+```
+
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div>📞 0 800 50-56-57 | 📧 info@mega-ton.com.ua</div>
+            <div class="top-bar-links">
+                <a href="#">Для монтажників</a>
+                <a href="#">Гарантії</a>
+                <a href="#">Доставка</a>
+            </div>
+        </div>
+    </div>
+
+```
+<!-- Header -->
+<header>
+    <div class="header-content">
+        <div class="logo">
+            <div>
+                <div class="logo-text">BOSCH</div>
+                <div class="logo-subtitle">Теплові насоси</div>
+            </div>
+        </div>
+        <nav>
+            <a href="#" class="active">Головна</a>
+            <a href="#models">Моделі</a>
+            <a href="#schemas">Схеми підключення</a>
+            <a href="#installation">Монтаж</a>
+            <a href="#documentation">Документація</a>
+            <a href="#support">Підтримка</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Breadcrumbs -->
+<div class="breadcrumbs">
+    <a href="#">Головна</a> / <a href="#">Обладнання</a> / <a href="#">Теплові насоси</a> / <strong>Bosch</strong>
+</div>
+
+<!-- Hero Banner -->
+<div class="container">
+    <div class="hero-banner fade-in">
+        <h1>Теплові Насоси Bosch</h1>
+        <p>Професійний технічний портал для інсталяторів. Повний каталог моделей, схеми підключення, інструкції з монтажу та технічна документація.</p>
+    </div>
+
+    <!-- Content Wrapper -->
+    <div class="content-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Навігація</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#models" class="active">Каталог моделей</a></li>
+                <li><a href="#comparison">Порівняння</a></li>
+                <li><a href="#schemas">Схеми підключення</a></li>
+                <li><a href="#installation">Інструкція з монтажу</a></li>
+                <li><a href="#specs">Технічні характеристики</a></li>
+                <li><a href="#downloads">Завантаження</a></li>
+            </ul>
+
+            <div style="margin-top: 2rem; padding: 1rem; background: white; border-radius: 8px; border: 2px solid var(--bosch-red);">
+                <h4 style="color: var(--bosch-red); margin-bottom: 0.5rem;">Потрібна консультація?</h4>
+                <p style="font-size: 0.85rem; color: var(--text-gray); margin-bottom: 1rem;">Наші фахівці допоможуть підібрати оптимальне рішення</p>
+                <a href="#" class="btn btn-primary" style="width: 100%;">Зв'язатися</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <section id="models">
+                <h2 class="page-title">Каталог Теплових Насосів Bosch</h2>
+                <p class="page-subtitle">Повний асортимент теплових насосів для житлових та комерційних об'єктів</p>
+
+                <!-- Features -->
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">⚡</div>
+                        <div class="feature-title">Висока ефективність</div>
+                        <div class="feature-text">COP до 5.8</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🌡️</div>
+                        <div class="feature-title">Робота до -20°C</div>
+                        <div class="feature-text">Надійність у будь-яку погоду</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🔇</div>
+                        <div class="feature-title">Низький шум</div>
+                        <div class="feature-text">До 53 дБ(A)</div>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📱</div>
+                        <div class="feature-title">Smart керування</div>
+                        <div class="feature-text">Через смартфон</div>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card fade-in">
+                        <div class="product-image">
+                            <span class="product-badge">ТОП</span>
+                            <img src="https://www.bosch-thermotechnology.com/ocsmedia/optimized/full/o285381v16_BCAW13P-O_49661_72DPI.png" alt="Bosch Compress 7000i AW" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Compress 7000i AW</h3>
+                            <div class="product-type">Повітря-Вода | Моноблок</div>
+                            <ul class="product-specs">
+                                <li>
+                                    <span class="spec-label">Потужність:</span>
+                                    <span class="spec-value">7-17 кВт</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">COP:</span>
+                                    <span class="spec-value">до 5.1</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Робоча t°:</span>
+                                    <span class="spec-value">-20°C...+45°C</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Шум:</span>
+                                    <span class="spec-value">до 53 дБ</span>
+                                </li>
+                            </ul>
+                            <p class="product-description">
+                                Найефективніший тепловий насос типу моноблок з інверторним двороторним компресором. Підходить для опалення, охолодження та підігріву ГВП.
+                            </p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary">Детальніше</button>
+                                <button class="btn btn-secondary">Схема</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card fade-in">
+                        <div class="product-image">
+                            <span class="product-badge">A+++</span>
+                            <img src="https://cdn.billiger-heizen.de/media/image/15/7e/8e/compress-7000-lw_600x600.jpg" alt="Bosch Compress 7000 LW" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Compress 7000 LW</h3>
+                            <div class="product-type">Ґрунт-Вода | Внутрішній блок</div>
+                            <ul class="product-specs">
+                                <li>
+                                    <span class="spec-label">Потужність:</span>
+                                    <span class="spec-value">22-80 кВт</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">SCOP:</span>
+                                    <span class="spec-value">до 5.8</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Клас:</span>
+                                    <span class="spec-value">A+++</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Застосування:</span>
+                                    <span class="spec-value">Комерція</span>
+                                </li>
+                            </ul>
+                            <p class="product-description">
+                                Геотермальний тепловий насос для комерційних об'єктів. Найвищі показники енергоефективності завдяки використанню енергії ґрунту.
+                            </p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary">Детальніше</button>
+                                <button class="btn btn-secondary">Схема</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card fade-in">
+                        <div class="product-image">
+                            <span class="product-badge">НОВИНКА</span>
+                            <img src="https://www.bosch-thermotechnology.com/ocsmedia/optimized/full/o440743v16_Compress-3000-AWP-7-BR2A-O_rdax_640x426_80.png" alt="Bosch Compress 3000 AWP" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Compress 3000 AWP</h3>
+                            <div class="product-type">Повітря-Вода | Сплит-система</div>
+                            <ul class="product-specs">
+                                <li>
+                                    <span class="spec-label">Потужність:</span>
+                                    <span class="spec-value">4-15 кВт</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Застосування:</span>
+                                    <span class="spec-value">Житло</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Функції:</span>
+                                    <span class="spec-value">Опал./ГВП/Охол.</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Тип:</span>
+                                    <span class="spec-value">Сплит</span>
+                                </li>
+                            </ul>
+                            <p class="product-description">
+                                Універсальне рішення для одно- та двосімейних будинків. Підходить для нових будівель та модернізації існуючих систем.
+                            </p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary">Детальніше</button>
+                                <button class="btn btn-secondary">Схема</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card fade-in">
+                        <div class="product-image">
+                            <img src="https://www.bosch-thermotechnology.com/ocsmedia/optimized/full/o285411v16_Compress-5000-LW-M_rdax_640x426_80.png" alt="Bosch Compress 5000 LW" style="width: 100%; height: 100%; object-fit: contain;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Compress 5000 LW</h3>
+                            <div class="product-type">Ґрунт-Вода | Компактний</div>
+                            <ul class="product-specs">
+                                <li>
+                                    <span class="spec-label">Потужність:</span>
+                                    <span class="spec-value">6-17 кВт</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Особливість:</span>
+                                    <span class="spec-value">Каскадування</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Застосування:</span>
+                                    <span class="spec-value">Житло</span>
+                                </li>
+                                <li>
+                                    <span class="spec-label">Джерело:</span>
+                                    <span class="spec-value">Ґрунт/Вода</span>
+                                </li>
+                            </ul>
+                            <p class="product-description">
+                                Компактний геотермальний насос з можливістю каскадного підключення. Ідеальний для низькотемпературних систем опалення.
+                            </p>
+                            <div class="product-actions">
+                                <button class="btn btn-primary">Детальніше</button>
+                                <button class="btn btn-secondary">Схема</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h4>ℹ️ Як вибрати тепловий насос?</h4>
+                    <p>При виборі теплового насосу враховуйте: площу об'єкта, теплові втрати будівлі, тип системи опалення (радіатори/тепла підлога), наявність ГВП, можливість розміщення зовнішнього блоку або буріння свердловин. Наші спеціалісти допоможуть з розрахунками.</p>
+                </div>
+            </section>
+
+            <!-- Schemas Section -->
+            <section id="schemas" style="margin-top: 4rem;">
+                <h2 class="page-title">Схеми Підключення</h2>
+                <p class="page-subtitle">Типові схеми монтажу для різних конфігурацій систем</p>
+
+                <div class="warning-box">
+                    <h4>⚠️ Важлива інформація</h4>
+                    <p>Всі роботи з підключення теплового насосу повинні виконуватися сертифікованими спеціалістами згідно з національними та місцевими нормами безпеки. Неправильний монтаж може призвести до втрати гарантії.</p>
+                </div>
+
+                <div class="schema-grid">
+                    <div class="schema-card">
+                        <span class="schema-number">1</span>
+                        <div style="width: 100%; height: 200px; background: #f5f5f5; border-radius: 8px; margin-bottom: 1rem; overflow: hidden;">
+                            <img src="https://heatable.co.uk/boiler-advice/wp-content/uploads/2022/02/Air-source-heat-pump-schematic.png" alt="Базова схема моноблок" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 class="schema-title">Базове підключення моноблок</h3>
+                        <p class="schema-description">
+                            Стандартна схема підключення теплового насосу типу моноблок до системи опалення та ГВП.
+                        </p>
+                        <ul class="schema-list">
+                            <li>Зовнішній блок на фундаменті</li>
+                            <li>Внутрішній модуль в котельні</li>
+                            <li>Буферна ємність 300-500 л</li>
+                            <li>Бойлер непрямого нагріву</li>
+                            <li>Система захисту від замерзання</li>
+                        </ul>
+                        <button class="btn btn-secondary">Завантажити PDF</button>
+                    </div>
+
+                    <div class="schema-card">
+                        <span class="schema-number">2</span>
+                        <div style="width: 100%; height: 200px; background: #f5f5f5; border-radius: 8px; margin-bottom: 1rem; overflow: hidden;">
+                            <img src="https://www.slenergy.co.uk/wp-content/uploads/2022/12/Ground-Source-Heat-Pump-Installation-Guide.jpg" alt="Геотермальна система" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 class="schema-title">Геотермальна система</h3>
+                        <p class="schema-description">
+                            Підключення теплового насосу ґрунт-вода з вертикальними або горизонтальними колекторами.
+                        </p>
+                        <ul class="schema-list">
+                            <li>Ґрунтовий контур (70-120 м)</li>
+                            <li>Розподільний колектор</li>
+                            <li>Циркуляційний насос геоконтуру</li>
+                            <li>Буферна ємність</li>
+                            <li>Система моніторингу</li>
+                        </ul>
+                        <button class="btn btn-secondary">Завантажити PDF</button>
+                    </div>
+
+                    <div class="schema-card">
+                        <span class="schema-number">3</span>
+                        <div style="width: 100%; height: 200px; background: #f5f5f5; border-radius: 8px; margin-bottom: 1rem; overflow: hidden;">
+                            <img src="https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Worcester-Bosch-Group-Greenstar-System-Combi-Hybrid-Files-Schematics-Hybrid-Heat-Pump-Combi-Schematic.jpg" alt="Гібридна система" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 class="schema-title">Гібридна система</h3>
+                        <p class="schema-description">
+                            Комбінація теплового насосу з газовим котлом для підвищення надійності та ефективності.
+                        </p>
+                        <ul class="schema-list">
+                            <li>ТН як основне джерело</li>
+                            <li>Газовий котел резервний</li>
+                            <li>Автоматичне перемикання</li>
+                            <li>Загальна буферна ємність</li>
+                            <li>Оптимізація витрат</li>
+                        </ul>
+                        <button class="btn btn-secondary">Завантажити PDF</button>
+                    </div>
+
+                    <div class="schema-card">
+                        <span class="schema-number">4</span>
+                        <div style="width: 100%; height: 200px; background: #f5f5f5; border-radius: 8px; margin-bottom: 1rem; overflow: hidden;">
+                            <img src="https://www.installmart.com/blog/wp-content/uploads/2019/01/UFH-system-with-heat-pump.png" alt="Схема з теплою підлогою" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 class="schema-title">З теплою підлогою</h3>
+                        <p class="schema-description">
+                            Оптимальна схема для низькотемпературних систем підлогового опалення.
+                        </p>
+                        <ul class="schema-list">
+                            <li>Колектор теплої підлоги</li>
+                            <li>Термоприводи на контурах</li>
+                            <li>Погодозалежна автоматика</li>
+                            <li>Зональне регулювання</li>
+                            <li>Максимальний COP</li>
+                        </ul>
+                        <button class="btn btn-secondary">Завантажити PDF</button>
+                    </div>
+
+                    <div class="schema-card">
+                        <span class="schema-number">5</span>
+                        <div style="width: 100%; height: 200px; background: #f5f5f5; border-radius: 8px; margin-bottom: 1rem; overflow: hidden;">
+                            <img src="https://cdn.sanity.io/images/tlr8oxjg/production/d27aa8e48c8e8a087ce8e6f8f2e3f4e8b2f8cf93-1200x800.png?w=1200&h=800&fit=crop" alt="Каскадне підключення" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 class="schema-title">Каскадне підключення</h3>
+                        <p class="schema-description">
+                            Схема для об'єктів з великою тепловою потужністю - 2-4 теплові насоси.
+                        </p>
+                        <ul class="schema-list">
+                            <li>2-4 ТН в каскаді</li>
+                            <li>Master-Slave управління</li>
+                            <li>Розподіл навантаження</li>
+                            <li>Резервування</li>
+                            <li>Оптимізація роботи</li>
+                        </ul>
+                        <button class="btn btn-secondary">Завантажити PDF</button>
+                    </div>
+
+                    <div class="schema-card">
+                        <span class="schema-number">6</span>
+                        <div style="width: 100%; height: 200px; background: #f5f5f5; border-radius: 8px; margin-bottom: 1rem; overflow: hidden;">
+                            <img src="https://www.bosch-industrial.com/media/heating_systems/schematicsDiagram_heatpump_cooling.png" alt="Система з охолодженням" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3 class="schema-title">З функцією охолодження</h3>
+                        <p class="schema-description">
+                            Реверсивна система для опалення взимку та кондиціонування влітку.
+                        </p>
+                        <ul class="schema-list">
+                            <li>Реверсивний режим</li>
+                            <li>Фанкойли або підлога</li>
+                            <li>Контроль конденсації</li>
+                            <li>Автоматичне перемикання</li>
+                            <li>Комфорт цілий рік</li>
+                        </ul>
+                        <button class="btn btn-secondary">Завантажити PDF</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Installation Section -->
+            <section id="installation" style="margin-top: 4rem;">
+                <h2 class="page-title">Інструкція з Монтажу</h2>
+                <p class="page-subtitle">Покрокове керівництво для професійних інсталяторів</p>
+
+                <div class="success-box">
+                    <h4>✅ Перед початком робіт</h4>
+                    <p>Переконайтеся, що у вас є всі необхідні інструменти, матеріали та дозволи. Ознайомтеся з повною технічною документацією виробника.</p>
+                </div>
+
+                <div class="installation-steps">
+                    <div class="installation-step">
+                        <h3 class="step-title">Підготовка місця встановлення</h3>
+                        <p class="step-description">
+                            Вибір оптимального місця для зовнішнього блоку: мінімальна відстань від стін будівлі 60 см, від сусідів - не менше 3 метрів. Підготовка фундаменту: бетонна площадка або віброопори. Забезпечення вільного доступу повітря з усіх боків.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Монтаж зовнішнього блоку</h3>
+                        <p class="step-description">
+                            Встановлення блоку на підготовлену основу з використанням віброізоляційних опор. Вирівнювання за рівнем у двох площинах. Підключення дренажної системи з нахилом не менше 2%. Захист від атмосферних опадів та механічних пошкоджень.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Встановлення внутрішніх компонентів</h3>
+                        <p class="step-description">
+                            Монтаж внутрішнього модуля на стіну або підлогу в технічному приміщенні. Встановлення буферної ємності та бойлера ГВП. Підключення системи опалення через розподільний колектор. Монтаж групи безпеки та розширювального бака.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Гідравлічне підключення</h3>
+                        <p class="step-description">
+                            Прокладка труб подачі та зворотки з теплоізоляцією мінімум 13 мм. Встановлення магнітного фільтра на зворотній лінії. Монтаж запірної арматури та контрольних приладів. Підключення системи заповнення та підживлення.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Електричне підключення</h3>
+                        <p class="step-description">
+                            Прокладка силового кабелю відповідного перерізу від розподільного щита. Підключення через окремий автоматичний вимикач та УЗО. Підключення термостата, датчиків температури та інших елементів автоматики. Заземлення згідно з нормами.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Заповнення та промивка системи</h3>
+                        <p class="step-description">
+                            Промивка системи до чистої води. Заповнення теплоносієм (вода + антифриз або інгібітор корозії) згідно з вимогами виробника. Видалення повітря з усіх контурів. Перевірка герметичності всіх з'єднань під робочим тиском.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Налаштування автоматики</h3>
+                        <p class="step-description">
+                            Програмування контролера відповідно до параметрів об'єкта. Налаштування погодозалежного регулювання та кривої опалення. Встановлення температурних режимів та графіків роботи. Активація захисних функцій та аварійних сигналізацій.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Пуско-налагоджувальні роботи</h3>
+                        <p class="step-description">
+                            Перший запуск системи в присутності представника сервісного центру. Тестування всіх режимів роботи: опалення, охолодження (якщо є), ГВП. Перевірка параметрів роботи компресора, вимірювання споживаної потужності. Оптимізація налаштувань.
+                        </p>
+                    </div>
+
+                    <div class="installation-step">
+                        <h3 class="step-title">Інструктаж та здача об'єкта</h3>
+                        <p class="step-description">
+                            Навчання замовника роботі з системою та панеллю управління. Пояснення основних функцій, режимів та аварійних ситуацій. Передача технічної документації, гарантійних талонів та сертифікатів. Складання акту здачі-приймання робіт.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Критично важливо</h4>
+                    <p><strong>Якість води:</strong> pH 7.5-9.0, жорсткість менше 3.0 ммоль/л, провідність менше 100 мкСм/см. Використовуйте пом'якшувач води та інгібітори корозії.</p>
+                    <p style="margin-top: 0.5rem;"><strong>Електробезпека:</strong> Всі електричні з'єднання повинні відповідати ПУЕ та місцевим нормам. Обов'язкове заземлення.</p>
+                    <p style="margin-top: 0.5rem;"><strong>Гарантія:</strong> Монтаж повинен виконуватися сертифікованими спеціалістами. Зберігайте всю документацію.</p>
+                </div>
+            </section>
+
+            <!-- Technical Specs Section -->
+            <section id="specs" style="margin-top: 4rem;">
+                <h2 class="page-title">Технічні Характеристики</h2>
+                <p class="page-subtitle">Порівняльна таблиця основних параметрів</p>
+
+                <table class="specs-table">
+                    <thead>
+                        <tr>
+                            <th>Параметр</th>
+                            <th>Compress 7000i AW</th>
+                            <th>Compress 7000 LW</th>
+                            <th>Compress 3000 AWP</th>
+                            <th>Compress 5000 LW</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Тип системи</strong></td>
+                            <td>Повітря-Вода</td>
+                            <td>Ґрунт-Вода</td>
+                            <td>Повітря-Вода</td>
+                            <td>Ґрунт-Вода</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Потужність опалення</strong></td>
+                            <td>7-17 кВт</td>
+                            <td>22-80 кВт</td>
+                            <td>4-15 кВт</td>
+                            <td>6-17 кВт</td>
+                        </tr>
+                        <tr>
+                            <td><strong>COP/SCOP</strong></td>
+                            <td>до 5.1</td>
+                            <td>до 5.8</td>
+                            <td>до 4.8</td>
+                            <td>до 5.4</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Енергоклас</strong></td>
+                            <td>A+++</td>
+                            <td>A+++</td>
+                            <td>A++</td>
+                            <td>A+++</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Робоча температура</strong></td>
+                            <td>-20°C...+45°C</td>
+                            <td>-5°C...+25°C</td>
+                            <td>-20°C...+43°C</td>
+                            <td>-5°C...+25°C</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Max t° води</strong></td>
+                            <td>62°C</td>
+                            <td>65°C</td>
+                            <td>60°C</td>
+                            <td>65°C</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Рівень шуму</strong></td>
+                            <td>до 53 дБ(A)</td>
+                            <td>35-45 дБ(A)</td>
+                            <td>до 55 дБ(A)</td>
+                            <td>38-43 дБ(A)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Охолодження</strong></td>
+                            <td>Так (реверс)</td>
+                            <td>Пасивне</td>
+                            <td>Так</td>
+                            <td>Пасивне/Активне</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Інвертор</strong></td>
+                            <td>Так (двороторний)</td>
+                            <td>Так</td>
+                            <td>Ні</td>
+                            <td>Так</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Smart керування</strong></td>
+                            <td>Так (WiFi)</td>
+                            <td>Опційно</td>
+                            <td>Базове</td>
+                            <td>Опційно</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Каскадування</strong></td>
+                            <td>До 4 шт</td>
+                            <td>До 8 шт</td>
+                            <td>Ні</td>
+                            <td>До 4 шт</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Застосування</strong></td>
+                            <td>Житло 1-2 сім'ї</td>
+                            <td>Комерція/Житло</td>
+                            <td>Житло 1-2 сім'ї</td>
+                            <td>Житло 1-2 сім'ї</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Гарантія</strong></td>
+                            <td>5 років</td>
+                            <td>5 років</td>
+                            <td>5 років</td>
+                            <td>5 років</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="info-box">
+                    <h4>💡 Розшифровка показників</h4>
+                    <p><strong>COP (Coefficient of Performance)</strong> - коефіцієнт ефективності. Показує скільки кВт тепла виробляє насос на 1 кВт споживаної електроенергії.</p>
+                    <p style="margin-top: 0.5rem;"><strong>SCOP (Seasonal COP)</strong> - сезонний коефіцієнт ефективності. Середній показник за опалювальний сезон.</p>
+                    <p style="margin-top: 0.5rem;"><strong>Енергоклас A+++</strong> - найвищий клас енергоефективності згідно з європейськими стандартами.</p>
+                </div>
+            </section>
+
+            <!-- Downloads Section -->
+            <section id="downloads" style="margin-top: 4rem;">
+                <h2 class="page-title">Завантаження</h2>
+                <p class="page-subtitle">Технічна документація та додаткові матеріали</p>
+
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">📄</div>
+                        <div class="feature-title">Інструкції з монтажу</div>
+                        <div class="feature-text">PDF, всі моделі</div>
+                        <button class="btn btn-primary" style="margin-top: 1rem;">Завантажити</button>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📐</div>
+                        <div class="feature-title">Креслення та схеми</div>
+                        <div class="feature-text">DWG, PDF форматі</div>
+                        <button class="btn btn-primary" style="margin-top: 1rem;">Завантажити</button>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🎓</div>
+                        <div class="feature-title">Навчальні відео</div>
+                        <div class="feature-text">Покрокові інструкції</div>
+                        <button class="btn btn-primary" style="margin-top: 1rem;">Переглянути</button>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🧮</div>
+                        <div class="feature-title">Калькулятор підбору</div>
+                        <div class="feature-text">Онлайн інструмент</div>
+                        <button class="btn btn-primary" style="margin-top: 1rem;">Відкрити</button>
+                    </div>
+                </div>
+
+                <div class="success-box">
+                    <h4>🎯 Партнерська програма Bosch</h4>
+                    <p>Станьте офіційним партнером Bosch та отримайте доступ до:</p>
+                    <ul style="margin-top: 0.5rem; margin-left: 1.5rem; color: var(--text-gray);">
+                        <li>Спеціальних партнерських цін</li>
+                        <li>Пріоритетної технічної підтримки</li>
+                        <li>Безкоштовних навчальних програм</li>
+                        <li>Маркетингових матеріалів</li>
+                        <li>Сертифікації інсталяторів</li>
+                    </ul>
+                    <button class="btn btn-primary" style="margin-top: 1rem;">Подати заявку</button>
+                </div>
+            </section>
+        </main>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>Про компанію</h4>
+            <ul>
+                <li><a href="#">Про Mega-Ton</a></li>
+                <li><a href="#">Наші об'єкти</a></li>
+                <li><a href="#">Партнери</a></li>
+                <li><a href="#">Відгуки</a></li>
+                <li><a href="#">Вакансії</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Покупцям</h4>
+            <ul>
+                <li><a href="#">Доставка та оплата</a></li>
+                <li><a href="#">Гарантії</a></li>
+                <li><a href="#">Повернення товару</a></li>
+                <li><a href="#">Політика конфіденційності</a></li>
+                <li><a href="#">Публічна оферта</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Монтажникам</h4>
+            <ul>
+                <li><a href="#">Технічна підтримка</a></li>
+                <li><a href="#">Навчальні матеріали</a></li>
+                <li><a href="#">Сертифікація</a></li>
+                <li><a href="#">Партнерська програма</a></li>
+                <li><a href="#">B2B портал</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Контакти</h4>
+            <ul>
+                <li>📞 0 800 50-56-57 (безкоштовно)</li>
+                <li>📞 (067) 681-29-83</li>
+                <li>📧 info@mega-ton.com.ua</li>
+                <li>📍 м. Львів, вул. Богданівська, 44</li>
+                <li>🕒 Пн-Сб: 09:00-20:00, Нд: 09:00-17:00</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2014-2025 Mega-Ton. Усі права захищені. | Офіційний дистриб'ютор Bosch в Україні</p>
+    </div>
+</footer>
+
+<script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    // Active menu items
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.sidebar-menu a');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (pageYOffset >= sectionTop - 200) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href').substring(1) === current) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    // Animation on scroll
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('fade-in');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.product-card, .schema-card, .feature, .installation-step').forEach(el => {
+        observer.observe(el);
+    });
+</script>
+```
+
+</body>
+</html>
